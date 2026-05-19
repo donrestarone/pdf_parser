@@ -1,0 +1,353 @@
+{
+  "companies": {
+    "Apex Freight": {
+      "periods": {
+        "Q2 2025": {
+          "Completed Shipments": "1.28M",
+          "Active Shippers": "3460",
+          "Active Carriers": "7900",
+          "On-Time Delivery": "96.1%",
+          "Take Rate": "11.2%",
+          "SaaS Revenue": "0.7M",
+          "Revenue": "9.3M",
+          "Gross Margin": "54%",
+          "Marketing % Revenue": "16%",
+          "Support Tickets / 1K": "14.3",
+          "Headcount": "204",
+          "Transaction Revenue": "8.6M"
+        }
+      }
+    },
+    "CarbonTrack": {
+      "periods": {
+        "Q2 2025": {
+          "ARR": "$16.9M",
+          "Revenue": "$4.1M",
+          "Gross Margin": "73%",
+          "NDR": "121%",
+          "Logo Churn": "3.8%",
+          "Paying Entities": "1,042",
+          "Headcount": "78",
+          "Cash": "$13.8M",
+          "Emission Records Processed (QTD)": "88.4M",
+          "Connected Data Source Integrations": "214",
+          "Scope 3 Value Chain Entities Tracked": "28,600",
+          "Avg. Reporting Frameworks per Client": "2.3",
+          "Automated Audit Trail Coverage": "96%",
+          "API Data Ingestion Uptime": "99.89%"
+        }
+      }
+    },
+    "ClearPay": {
+      "periods": {
+        "Q2 2025": {
+          "TPV": "$3.42B",
+          "Net Revenue": "$14.8M",
+          "Platform Revenue": "$2.1M",
+          "Implementation Revenue": "$0.4M",
+          "Revenue": "$17.3M",
+          "Gross Margin": "67%",
+          "Headcount": "211",
+          "Cash": "$38.4M",
+          "Active Platforms": "184",
+          "Transactions Processed": "28.6M",
+          "Avg Transaction Size": "$119.6",
+          "Payment Failure Rate": "0.31%",
+          "Reconciliation Accuracy": "99.87%",
+          "API Uptime": "99.94%"
+        }
+      }
+    },
+    "ConstructIQ": {
+      "periods": {
+        "Q2 2025": {
+          "DAU % Licensed": "58%",
+          "ARR": "$18.6M",
+          "Revenue": "$4.5M",
+          "Gross Margin": "71%",
+          "NDR": "112%",
+          "Logo Churn": "6.3%",
+          "Paying Accounts": "834",
+          "Module Attach Rate": "2.4",
+          "Headcount": "89",
+          "Cash": "$11.2M",
+          "Active Projects": "12,400",
+          "Documents Processed (QTD)": "2.1M",
+          "Safety Inspection Completions (QTD)": "94,000",
+          "Subcontractor Portal Connections": "3,810"
+        }
+      }
+    },
+    "FleetLink": {
+      "periods": {
+        "Q1 2025": {
+          "Completed Shipments": "1.17M",
+          "Active Shippers": "3310",
+          "Active Carriers": "7550",
+          "Take Rate": "11.0%",
+          "Revenue": "8.9M",
+          "Gross Margin": "52%",
+          "Contribution Margin/Shipment": "2.19",
+          "Marketing % Revenue": "17%",
+          "Support Tickets / 1K": "14.9"
+        },
+        "Q4 2024": {
+          "Completed Shipments": "1.07M",
+          "Active Shippers": "3180",
+          "Active Carriers": "7210",
+          "On-Time Delivery": "94.6%",
+          "Take Rate": "10.8%",
+          "Gross Margin": "51%",
+          "Contribution Margin/Shipment": "2.10",
+          "Marketing % Revenue": "18%",
+          "Support Tickets / 1K": "15.8",
+          "Headcount": "196",
+          "Revenue": "9.0M"
+        }
+      }
+    },
+    "LendBridge": {
+      "periods": {
+        "Q1 2025": {
+          "Revenue": "12.1M",
+          "Interest Expense": "(3.2M)",
+          "Net Interest Margin": "9.3%",
+          "Fee Income": "1.0M",
+          "Gross Margin": "61%",
+          "Active Borrowers": "1380",
+          "Avg Loan Size": "81k",
+          "Covenant Headroom": "132bps",
+          "Headcount": "182",
+          "Loan Book": "$302M",
+          "Charge-off Rate": "3.3%",
+          "Services": "11.8%",
+          "Manufacturing": "11.4%",
+          "Retail": "12.3%",
+          "Hospitality": "13.1%",
+          "Other": "11.9%"
+        },
+        "Q2 2024": {
+          "Revenue": "10.1M",
+          "Interest Expense": "(2.9M)",
+          "Net Interest Margin": "8.6%",
+          "Fee Income": "0.7M",
+          "Gross Margin": "58%",
+          "Pre-Provision Margin": "29%",
+          "Active Borrowers": "1180",
+          "Avg Loan Size": "72k",
+          "Covenant Headroom": "140bps",
+          "Headcount": "162",
+          "Loan Book": "$258M",
+          "Charge-off Rate": "4.2%",
+          "Services": "37%",
+          "Manufacturing": "24%",
+          "Retail": "19%",
+          "Hospitality": "13%",
+          "Other": "7%"
+        },
+        "Q2 2025": {
+          "Revenue": "12.7M",
+          "Interest Expense": "(3.4M)",
+          "Net Interest Margin": "9.4%",
+          "Fee Income": "1.1M",
+          "Gross Margin": "62%",
+          "Pre-Provision Margin": "34%",
+          "Active Borrowers": "1420",
+          "Avg Loan Size": "84k",
+          "Covenant Headroom": "148bps",
+          "Headcount": "188",
+          "Loan Book": "$316M",
+          "Charge-off Rate": "3.1%",
+          "Services": "38%",
+          "Manufacturing": "26%",
+          "Retail": "17%",
+          "Hospitality": "12%",
+          "Other": "7%"
+        },
+        "Q3 2024": {
+          "Revenue": "10.8M",
+          "Interest Expense": "(3.0M)",
+          "Net Interest Margin": "8.9%",
+          "Fee Income": "0.8M",
+          "Gross Margin": "59%",
+          "Pre-Provision Margin": "31%",
+          "Active Borrowers": "1250",
+          "Avg Loan Size": "75k",
+          "Covenant Headroom": "125bps",
+          "Headcount": "169",
+          "Loan Book": "$274M",
+          "Charge-off Rate": "3.9%",
+          "Services": "37%",
+          "Manufacturing": "25%",
+          "Retail": "18%",
+          "Hospitality": "13%",
+          "Other": "7%"
+        },
+        "Q4 2024": {
+          "Revenue": "11.4M",
+          "Interest Expense": "(3.1M)",
+          "Net Interest Margin": "9.1%",
+          "Fee Income": "0.9M",
+          "Gross Margin": "60%",
+          "Active Borrowers": "1310",
+          "Avg Loan Size": "78k",
+          "Covenant Headroom": "118bps",
+          "Headcount": "175",
+          "Loan Book": "$291M",
+          "Charge-off Rate": "3.6%"
+        }
+      }
+    },
+    "MediSight": {
+      "periods": {
+        "Q1 2025": {
+          "Revenue": "6.3M",
+          "Gross Margin": "76%",
+          "ARR": "26.1M",
+          "Expansion ARR %": "85%",
+          "Contracted Annual Recurring Revenue": "26.1M",
+          "ARR Growth": "34%"
+        },
+        "Q2 2025": {
+          "Revenue": "6.8M",
+          "Gross Margin": "77%",
+          "Expansion ARR %": "87%",
+          "Headcount": "121",
+          "Contracted ARR (end of period)": "27.9M",
+          "ARR Growth": "31%",
+          "YoY Revenue Growth": "11%"
+        },
+        "Q4 2024": {
+          "Revenue": "6.1M",
+          "Gross Margin": "75%",
+          "Expansion ARR %": "82%",
+          "Headcount": "108",
+          "Contracted ARR (end of period)": "24.5M",
+          "ARR Growth": "38%"
+        }
+      }
+    },
+    "NovaCloud": {
+      "periods": {
+        "Q1 2025": {
+          "ARR": "31.6M",
+          "Gross Margin": "77%",
+          "ARR per FTE": "234k",
+          "Cash": "21.3M",
+          "Monthly Net Burn": "(0.82M)",
+          "Headcount": "135",
+          "Revenue": "$7.9M",
+          "NDR": "121%",
+          "Logo Churn": "6.1%",
+          "Qualified": "33",
+          "Proposal / Negotiation": "17",
+          "Verbal Commit": "5"
+        },
+        "Q2 2024": {
+          "ARR": "24.1M",
+          "Gross Margin": "74%",
+          "Cash": "29.5M",
+          "Monthly Net Burn": "(0.98M)",
+          "Headcount": "112",
+          "Revenue": "$5.8M",
+          "NDR": "115%",
+          "Logo Churn": "7.8%",
+          "Qualified": "$3.1M",
+          "Proposal / Negotiation": "$2.8M",
+          "Verbal Commit": "$1.5M"
+        },
+        "Q2 2025": {
+          "Gross Margin": "78%",
+          "NDR": "123%",
+          "ARR per FTE": "241k",
+          "Cash": "19.6M",
+          "Monthly Net Burn": "(0.75M)",
+          "Headcount": "142",
+          "Revenue": "$8.4M",
+          "ARR": "$34.2M",
+          "Logo Churn": "5.8%",
+          "Qualified": "$4.2M",
+          "Proposal / Negotiation": "$3.6M",
+          "Verbal Commit": "$2.0M"
+        },
+        "Q3 2024": {
+          "ARR": "26.8M",
+          "Gross Margin": "75%",
+          "Cash": "26.6M",
+          "Monthly Net Burn": "(0.95M)",
+          "Headcount": "120",
+          "Revenue": "$6.5M",
+          "NDR": "117%",
+          "Logo Churn": "7.2%"
+        },
+        "Q4 2024": {
+          "ARR": "29.1M",
+          "Cash": "24.0M",
+          "Monthly Net Burn": "(0.88M)",
+          "Headcount": "128",
+          "Revenue": "$7.2M",
+          "Logo Churn": "6.5%"
+        }
+      }
+    },
+    "PeopleFlow": {
+      "periods": {
+        "Q1 2025": {
+          "Revenue": "4.7M",
+          "Gross Margin": "74%",
+          "Logo Churn": "4.3%",
+          "Paying Customers": "395",
+          "Avg Seats per Customer": "144",
+          "Headcount": "92",
+          "Subscription ARR (end of period)": "19.8M",
+          "Net Pound Retention – NPR (LTM)": "117%"
+        },
+        "Q2 2025": {
+          "Revenue": "5.1M",
+          "Logo Churn": "4.2%",
+          "Paying Customers": "412",
+          "Avg Seats per Customer": "146",
+          "Headcount": "96",
+          "Subscription ARR (end of period)": "21.4M",
+          "NDR": "118%"
+        },
+        "Q4 2024": {
+          "Revenue": "4.4M",
+          "Gross Margin": "74%",
+          "Logo Churn": "4.5%",
+          "Paying Customers": "379",
+          "Avg Seats per Customer": "141",
+          "Headcount": "88",
+          "Subscription ARR (end of period)": "18.3M",
+          "NDR": "116%"
+        }
+      }
+    },
+    "TalentVault": {
+      "periods": {
+        "Q2 2025": {
+          "ARR": "$22.4M",
+          "Revenue": "$5.5M",
+          "Gross Margin": "76%",
+          "Gross Revenue Retention": "91%",
+          "NDR": "119%",
+          "Enterprise Accounts": "48",
+          "Paying Seats": "6,840",
+          "Headcount": "103",
+          "Cash": "$17.9M",
+          "Discovery / Qualified": "41",
+          "Active Evaluation": "22",
+          "Legal / Procurement": "9"
+        }
+      }
+    }
+  },
+  "portfolio_snapshots": [
+    {
+      "file": "Portfolio_Snapshot_Q2_2025.pdf",
+      "company": "Portfolio Snapshot",
+      "period": "Q2 2025"
+    }
+  ],
+  "errors": []
+}
